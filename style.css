@@ -284,9 +284,13 @@ ul {
   font-size: 24px;
   margin-bottom: 32px;
   padding-top: 0;
+  min-height: 68px; /* 2줄 크기로 고정하여 양쪽 리스트 시작 위치를 완전히 일치시킴 */
+  display: flex;
+  align-items: flex-start;
 }
 .feature-item {
   display: flex;
+  align-items: flex-start; /* 아이콘과 텍스트 영역의 시작점을 상단으로 통일 */
   gap: 16px;
   margin-bottom: 24px;
 }
@@ -310,7 +314,9 @@ ul {
 }
 .feature-text h4 {
   font-size: 18px;
-  margin-bottom: 4px;
+  line-height: 1.2;
+  margin-top: -2px; /* 아이콘 박스 상단과 텍스트 시작선을 Y축상으로 정교하게 맞춤 */
+  margin-bottom: 6px;
 }
 .feature-text p {
   font-size: 14px;
