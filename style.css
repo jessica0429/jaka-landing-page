@@ -303,6 +303,11 @@ ul {
   justify-content: center;
   flex-shrink: 0;
 }
+.feature-icon i {
+  width: 24px;
+  height: 24px;
+  color: var(--primary);
+}
 .feature-text h4 {
   font-size: 18px;
   margin-bottom: 4px;
@@ -745,13 +750,13 @@ ul {
   font-size: 13px;
   color: #475569;
 }
-.feature-icon {
+.lineup-feature-icon {
   width: 16px;
   height: 16px;
   color: #64748b;
   flex-shrink: 0;
 }
-.lineup-card.highlight .feature-icon {
+.lineup-card.highlight .lineup-feature-icon {
   color: var(--primary);
 }
 .lineup-note {
